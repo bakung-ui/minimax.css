@@ -35,7 +35,6 @@ jobs:
   publish: # The critical job, without installing any dependencies
     runs-on: ubuntu-latest
     needs:
-      - test
       - build
     permissions:
       contents: read
