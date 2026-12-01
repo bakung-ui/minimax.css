@@ -1,5 +1,32 @@
 # Changes to minimax.css
 
+### v26.12.0
+
+* I've done a massive cleanup and rewrite of the CSS in this version, adding and pruning a lot of rules and variables. There were way too many tweaks to document one by one, so i skipped the full changelog. That said, the codebase is now mature and stable, meaning no more massive changes down the road.
+
+### v26.5.0
+
+* Many changes have been implemented, such as renaming existing variables and adding new ones for specific elements. We've also introduced optional variables using the `--var-*` prefix, along with several property updates to various components.
+
+* Update `backdrop-filter` of `dialog::backdrop`, `[popover]` to `blur(.125rem)`.
+
+* Update `filter` property value of `[href]:focus` and `[href]:hover` to `brightness(120%)`.
+
+* Update `option:checked` `background-color` value from `--background-color-text` to `--code--background`.
+
+* Add `--transparent-color-accent` and `--focus-outline-accent` variables.
+
+* Add `[type="checkbox"]:checked:focus-visible` and `[type="radio"]:checked:focus-visible` `outline` property value.
+
+* Add `z-index: 1000;` to `*:focus-visible`.
+
+* Add variables `--placeholder--color`, `--option--checked-color` and `--option--checked-background`.
+
+* Add `color` property for `::placeholder`.
+
+* Remove variable `--focus--box-shadow`.
+
+
 ### v26.3.0
 
 * Add `outline-offset: 0;` to `*:focus-visible`.
@@ -36,6 +63,7 @@
 
 * Add variable `--small-header--font-weight` for `td` and `dt` elements.
 
+
 ### v26.2.0
 
 * Update button, [type="button"], [type="reset"], [type="submit"], and .btn for :active, :focus, and :hover.
@@ -62,9 +90,11 @@
 
 * Add compiled static files (replaces variable with static value) to distribution files.
 
+
 ### 26.01.3
 
 * Update changelog
+
 
 ### 26.01.2
 

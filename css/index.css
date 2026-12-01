@@ -1,14 +1,16 @@
 @charset "UTF-8";
 /**
  * 
- * Entry file to merge css files.
- * 
- * This file is editable.
- * 
- * // Import the entire package's main file (if defined in package.json style/main fields)
- * @import "my-npm-package";
+ * Main entry point for merging CSS files.
+ * This file is intended for user customization.
  *
- * // Import a specific file from the package
+ * For better maintainability and tracking of your variable and style overrides, 
+ * we recommend defining them in a separate file and importing it here.
+ * 
+ * Import the entire package via the 'style' or 'main' fields defined in package.json
+ * @import "my-npm-package";
+ * 
+ * Import a specific stylesheet from the package directory
  * @import "my-npm-package/path/to/specific/file.css";
  * 
  */

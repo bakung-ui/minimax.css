@@ -2,7 +2,7 @@
 
 > A modern alternative to CSS reset library, with variables
 
-@bakung-ui/minimax.css is a standalone "Reboot" stylesheet formerly bundled with @bakung-ui/bakung.css. I separated it specifically for simple blogs that don’t need a massive UI kit but still want to make the most of default HTML elements.
+@bakung-ui/minimax.css is a standalone "Reboot" stylesheet formerly bundled with @bakung-ui/bakung.css. I separated it specifically for simple blogs that don’t need a massive UI library but still want to make the most of default HTML elements.
 
 Our versioning is based on the year and month. Version 26.1.0 was launched in January 2026; all future releases, including minor updates, will follow this `year/month` format, for ex. `27.3.0` is release in March 2027.
 
@@ -44,6 +44,8 @@ https://cdn.jsdelivr.net/npm/@bakung-ui/minimax.css@latest/
     <!--
       Put your css files link here
     -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@bakung-ui/minimax.css@latest/dist/minimax.min.css">
+    <link rel="stylesheet" href="/public/my-custom-style.min.css">
   </head>
   <body>
   </body>
